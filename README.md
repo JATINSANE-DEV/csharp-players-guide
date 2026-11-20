@@ -5,7 +5,7 @@ This repo has my solutions to the book's challenges.
 
 ## Progress
 - [x] Level 3: Hello World
-- [x] Level 5-6: Variables, Type System
+- [x] Level 5-6: Variables,Type System
 - [x] Level 7: Math
 - [x] Level 8: Console 2.0
 - [x] Level 9: Decision Making
