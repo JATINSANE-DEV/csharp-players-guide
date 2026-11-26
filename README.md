@@ -3,7 +3,7 @@
 Hey, I am JATIN SRIVASTAV & I am learning C# from "The C# Player's Guide" by RB Whitaker.
 This repo has my solutions to the book's challenges.
 
-## Progress
+## Progress :- 
 - [x] Level 3: Hello World
 - [x] Level 5-6: Variables,Type System
 - [x] Level 7: Math
